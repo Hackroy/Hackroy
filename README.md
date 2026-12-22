@@ -31,7 +31,7 @@
 | Project | What it does |
 |---|---|
 | [**noteshare-hub**](https://github.com/Hackroy/noteshare-hub) | Student notes sharing platform |
-| [**crypto-tracker**](https://github.com/Hackroy/crypto-tracker) | Tracks crypto prices (apni ek line yahan likho) |
+| [**crypto-tracker**](https://github.com/Hackroy/crypto-tracker) | Tracks crypto prices () |
 | [**wisecow**](https://github.com/Hackroy/wisecow) | AccuKnox DevOps problem statement (fork), Shell |
 
 ---
